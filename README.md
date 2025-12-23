@@ -1,38 +1,42 @@
-# Vue 3 Reusable DropZone Component (TypeScript)
+# vue3ts_dropzone_demo
 
-### 🏗 Modular Design for File Upload Workflows
-**"Separation of Concerns" — A clean, reusable component-based approach to file ingestion in Vue 3.**
+This template should help get you started developing with Vue 3 in Vite.
 
-This project demonstrates the transition from imperative Vanilla JS event handling to a declarative, component-driven architecture using **Vue 3 (Composition API)** and **TypeScript**.
+## Recommended IDE Setup
 
----
+[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
 
-## 💡 The Architectural Goal
+## Recommended Browser Setup
 
-In my previous Vanilla JS projects (like LinkReplacer), UI and logic were tightly coupled. This experiment aims to:
-- **Componentize the UI:** Decouple the "Drop Area" logic into a dedicated `<DropZone />` component.
-- **Custom Event Emitting:** Use `@dropped` events to pass data from child to parent, keeping the business logic centralized in the main app.
-- **Type Safety:** Leverage TypeScript to ensure robust file handling and minimize runtime errors.
+- Chromium-based browsers (Chrome, Edge, Brave, etc.):
+  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
+  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
+- Firefox:
+  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
+  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
 
-## ✨ Key Features
+## Type Support for `.vue` Imports in TS
 
-- **Reusable DropZone:** A standalone component that can be dropped into any Vue project requiring file input.
-- **Clean Event Flow:** The parent component remains "clean," focusing only on what to do with the file (e.g., server upload, NLP processing) rather than how to handle the drag-and-drop events.
-- **Composition API:** Utilizes `script setup` and `ref` for modern, readable, and high-performance reactivity.
+TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
 
-## 🛠 Tech Stack
+## Customize configuration
 
-- **Framework:** Vue 3 (Composition API)
-- **Language:** TypeScript
-- **Tooling:** Vite (Standard for modern Vue development)
+See [Vite Configuration Reference](https://vite.dev/config/).
 
----
+## Project Setup
 
-## 👤 Learning Journey
+```sh
+npm install
+```
 
-As a **Technical Editor** moving toward **Full-Stack Automation**, I am evolving my toolset from script-based automation to scalable web applications. 
+### Compile and Hot-Reload for Development
 
-Learning Vue 3 allows me to:
-1. Build more complex dashboards for my publishing tools.
-2. Manage global states for multi-step data processing.
-3. Deliver a professional, reactive UX that matches modern web standards.
+```sh
+npm run dev
+```
+
+### Type-Check, Compile and Minify for Production
+
+```sh
+npm run build
+```
